@@ -69,13 +69,24 @@ An AI farming assistant that helps farmers with crop, pest, irrigation and gover
 
 ### 💊 Ananta Pharmacy
 
-A full-stack online pharmacy platform with product catalogue, cart and checkout, prescription uploads, order tracking, admin analytics and a delivery panel.
+A full-stack Django e-commerce platform for an online pharmacy, built for customers, pharmacy admins and delivery partners.
 
-**Highlights**
-- Razorpay payments, invoices and returns
-- Prescription upload and order history
-- Admin reports for sales, stock and expiry
-- Delivery partner dashboard and live order status
+**Customer features**
+- Browse categories, subcategories and products with search and offers
+- Wishlist, cart, checkout and Razorpay online payments
+- Upload prescriptions and view prescription history
+- Track orders, download invoices/receipts and request returns
+- Account, addresses, notifications and email OTP authentication
+
+**Admin & delivery features**
+- Dashboard analytics and reports for sales, orders, stock, users and product expiry
+- Product, category, offer and low-stock management
+- Delivery panel with pickup queue, out-for-delivery orders, live status and history
+
+**Project focus**
+- Real-world e-commerce workflows with PostgreSQL
+- Role-based access for customers, admins and delivery partners
+- Production deployment on Render with seeded catalogue data
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
