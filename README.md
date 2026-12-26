@@ -1,25 +1,27 @@
 <div align="center">
 
-# Hi, I'm Bharat Sodha 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0F766E,50:2563EB,100:7C3AED&text=Bharat%20Sodha&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=MCA%20Student%20%7C%20Aspiring%20Full-Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Bharat Sodha banner" />
 
-### MCA Student · Aspiring Full-Stack Developer
+### Building practical web, mobile and AI-powered products
 
-Building practical web, mobile and AI-powered applications that solve real-world problems.
+I turn real-world problems into clean, usable applications using **MERN, React Native, Python, Django and AI APIs**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bharat_Sodha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharat-sodha)
 [![GitHub](https://img.shields.io/badge/GitHub-BharatKumar090-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BharatKumar090)
+[![Ananta Pharmacy](https://img.shields.io/badge/Live_Project-Ananta_Pharmacy-0F766E?style=for-the-badge&logo=render&logoColor=white)](https://ananta-pharmacy.onrender.com)
 
 </div>
 
 ---
 
-## 🚀 About me
+## 👨‍💻 About me
 
-- 🎓 MCA student focused on full-stack development
-- 💻 Working with the **MERN stack, React Native (Expo), Python, Django and Streamlit**
-- 🤖 Interested in combining full-stack apps with AI tools like the **Google Gemini API**
-- 🌱 Currently learning production-ready APIs, deployment and better user experience
-- 🎯 Goal: turn real-world problems into clean, usable products
+- 🎓 **MCA student** focused on full-stack software development
+- 💻 Building with **MERN stack, React Native (Expo), Python, Django and Streamlit**
+- 🤖 Interested in combining full-stack applications with **Google Gemini API**
+- 🚀 Deploying real projects with **Render, PostgreSQL and MongoDB**
+- 🌱 Currently improving production-ready APIs, deployment, documentation and user experience
+- 🎯 Goal: build useful products, learn deeply and grow into a professional software developer
 
 ---
 
@@ -38,12 +40,15 @@ A civic issue reporting platform where residents report problems with photos and
 - Auto-routing with SLA tracking
 - Live map and real-time notifications
 - Analytics dashboards
+- Demo accounts for resident, department and staff roles
 
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Live demo:** [civicconnect-n8tq.onrender.com](https://civicconnect-n8tq.onrender.com)
 
 </td>
 <td width="50%" valign="top">
@@ -57,10 +62,13 @@ An AI farming assistant that helps farmers with crop, pest, irrigation and gover
 - Reusable assistant personas
 - Streaming Gemini responses
 - Saved, searchable chat history
+- Exportable conversations
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+**Live demo:** [kisanmitra-0b1m.onrender.com](https://kisanmitra-0b1m.onrender.com)
 
 </td>
 </tr>
@@ -104,6 +112,8 @@ A full-stack Django e-commerce platform for an online pharmacy, built for custom
 
 ## 🛠️ Tech stack
 
+<div align="center">
+
 **Languages**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -125,30 +135,37 @@ A full-stack Django e-commerce platform for an online pharmacy, built for custom
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**AI & tools**
+**AI, deployment & tools**
 
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
 
 ---
 
 ## 📈 Currently learning
 
 - Building production-ready full-stack applications
-- Writing cleaner APIs and better project documentation
-- Deploying projects and improving user experience
+- Designing cleaner REST APIs and database models
+- Authentication, payments and deployment workflows
+- Writing professional READMEs and project documentation
+- Improving UI/UX for real users
 
 ---
 
+## 🤝 Connect with me
+
 <div align="center">
 
-### 🤝 Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharat-sodha)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharat-sodha)
 
 *Always learning, always building.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:7C3AED,50:2563EB,100:0F766E&section=footer" alt="footer" />
 
 </div>
