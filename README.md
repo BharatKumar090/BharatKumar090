@@ -1,33 +1,119 @@
+<div align="center">
+
 # Hi, I'm Bharat Sodha 👋
 
-MCA student and aspiring full-stack developer building practical web and AI-powered applications.
+### MCA Student · Aspiring Full-Stack Developer
 
-I work with the **MERN stack, React Native (Expo), Python, Django and Streamlit**, and I enjoy turning real-world problems into usable products.
+Building practical web, mobile and AI-powered applications that solve real-world problems.
 
-## Featured projects
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bharat_Sodha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharat-sodha)
+[![GitHub](https://img.shields.io/badge/GitHub-BharatKumar090-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BharatKumar090)
 
-### CivicConnect
-A civic issue reporting platform built with React Native, Expo, Node.js, Express and MongoDB. Residents report issues with photos and location, departments assign field staff, and progress is tracked through role-based dashboards, live maps and real-time notifications.
+</div>
 
-### KisanMitra
-An AI farming assistant built with Python, Streamlit and the Google Gemini API. It supports text, image and PDF inputs, reusable assistant personas and saved chat history.
+---
 
-## Tech stack
+## 🚀 About me
 
-**Languages:** JavaScript, Python, HTML, CSS  
-**Frontend:** React, React Native, Expo  
-**Backend:** Node.js, Express, Django  
-**Database:** MongoDB  
-**AI tools:** Google Gemini API, Streamlit  
-**Tools:** Git, GitHub, VS Code
+- 🎓 MCA student focused on full-stack development
+- 💻 Working with the **MERN stack, React Native (Expo), Python, Django and Streamlit**
+- 🤖 Interested in combining full-stack apps with AI tools like the **Google Gemini API**
+- 🌱 Currently learning production-ready APIs, deployment and better user experience
+- 🎯 Goal: turn real-world problems into clean, usable products
 
-## Currently learning
+---
+
+## 🌟 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏙️ CivicConnect
+
+A civic issue reporting platform where residents report problems with photos and location, departments assign field staff, and progress is tracked end to end.
+
+**Highlights**
+- Resident, department, field-staff and admin roles
+- Auto-routing with SLA tracking
+- Live map and real-time notifications
+- Analytics dashboards
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌾 KisanMitra
+
+An AI farming assistant that helps farmers with crop, pest, irrigation and government-scheme questions in simple language.
+
+**Highlights**
+- Text, image and PDF inputs
+- Reusable assistant personas
+- Streaming Gemini responses
+- Saved, searchable chat history
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech stack
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Frontend & mobile**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+
+**Backend & database**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**AI & tools**
+
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📈 Currently learning
 
 - Building production-ready full-stack applications
 - Writing cleaner APIs and better project documentation
 - Deploying projects and improving user experience
 
-## Connect with me
+---
 
-- GitHub: [@BharatKumar090](https://github.com/BharatKumar090)
-- LinkedIn: [Bharat Sodha](https://www.linkedin.com/in/bharat-sodha)
+<div align="center">
+
+### 🤝 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharat-sodha)
+
+*Always learning, always building.*
+
+</div>
