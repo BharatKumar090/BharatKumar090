@@ -6,6 +6,7 @@
 
 I turn real-world problems into clean, usable applications using **MERN, React Native, Python, Django and AI APIs**.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bharatkumar090.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bharat_Sodha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharat-sodha)
 [![GitHub](https://img.shields.io/badge/GitHub-BharatKumar090-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BharatKumar090)
 [![Ananta Pharmacy](https://img.shields.io/badge/Live_Project-Ananta_Pharmacy-0F766E?style=for-the-badge&logo=render&logoColor=white)](https://ananta-pharmacy.onrender.com)
