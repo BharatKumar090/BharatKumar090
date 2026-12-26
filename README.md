@@ -30,3 +30,4 @@ An AI farming assistant built with Python, Streamlit and the Google Gemini API. 
 ## Connect with me
 
 - GitHub: [@BharatKumar090](https://github.com/BharatKumar090)
+- LinkedIn: [Bharat Sodha](https://www.linkedin.com/in/bharat-sodha)
