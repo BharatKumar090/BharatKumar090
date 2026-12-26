@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0F766E,50:2563EB,100:7C3AED&text=Bharat%20Sodha&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=MCA%20Student%20%7C%20Aspiring%20Full-Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Bharat Sodha banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0F766E,50:2563EB,100:7C3AED&text=Bharat%20Sodha&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=MCA%20Student%20%7C%20Aspiring%20Python%20Developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Bharat Sodha banner" />
 
 ### Building practical web, mobile and AI-powered products
 
