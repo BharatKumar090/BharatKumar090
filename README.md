@@ -64,6 +64,29 @@ An AI farming assistant that helps farmers with crop, pest, irrigation and gover
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 💊 Ananta Pharmacy
+
+A full-stack online pharmacy platform with product catalogue, cart and checkout, prescription uploads, order tracking, admin analytics and a delivery panel.
+
+**Highlights**
+- Razorpay payments, invoices and returns
+- Prescription upload and order history
+- Admin reports for sales, stock and expiry
+- Delivery partner dashboard and live order status
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
+
+**Live demo:** [ananta-pharmacy.onrender.com](https://ananta-pharmacy.onrender.com)
+
+</td>
+</tr>
 </table>
 
 ---
@@ -89,6 +112,7 @@ An AI farming assistant that helps farmers with crop, pest, irrigation and gover
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **AI & tools**
 
